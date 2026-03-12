@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+   <div class="">
+      <h1>Matricula de Jiu Jitsu</h1> 
+    <p>O Jiu-Jitsu, conhecido como "arte suave", <br />
+    é uma arte marcial japonesa focada em  <br />
+    combates de curta distância, que utiliza <br />
+    alavancas, projeções, imobilizações e <br />
+    finalizações para dominar e submeter o <br />
+    oponente, permitindo que uma pessoa menor <br />
+    e mais fraca vença um adversário maior e <br />
+    mais forte. Popularizado no Brasil pela <br />
+     família Gracie, o estilo foca na luta de chão.</p>
+     <button class="botao">Google</button>
+     <button class="botao">Facebook</button>
+   </div>
+   
+   
+   
+   
+   
+    
+       <img src="https://uploads.onecompiler.io/44g4vkpmw/44g4vbmb3/jiujitsu-cke.webp" alt="" />
+    
+     
+       
+    
+     
+     
+  </body>
+</html>
