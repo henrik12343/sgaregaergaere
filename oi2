@@ -1,0 +1,27 @@
+body{
+  padding: 25px;
+  display: flex;
+  background-color: black;
+}
+.title {
+	color: #5C6AC4;
+}
+img{
+ width: 300px;
+ height: 500px;
+}
+h1{
+color: white;
+}
+.botao{
+  width: 150px;
+  height: 80px;
+  border-radius: 25px;
+  background-color: grey;
+  border-color: white;
+  color: white;
+  
+}
+p{
+  color:white;
+}
